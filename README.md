@@ -2,7 +2,7 @@
 
 ### Aspiring Data Analyst
 
-I am an aspiring Data Analyst with skills in SQL, Python, Microsoft Excel, and Power BI. I enjoy exploring datasets, identifying meaningful patterns, and translating analysis into actionable business insights. My projects focus on customer behavior, profitability, and industry trends through data analysis and visualization.
+I am an aspiring Data Analyst with skills in SQL, Microsoft Excel, Power BI, and Python. I enjoy exploring datasets, identifying meaningful patterns, and translating analysis into actionable business insights. My projects focus on customer behavior, profitability, and industry trends through data analysis and visualization.
 
 **Email:** vvijayashanthi45@gmail.com
 
