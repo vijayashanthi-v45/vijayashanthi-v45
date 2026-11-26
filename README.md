@@ -1,84 +1,84 @@
 # Vijaya Shanthi V
+
 ### Aspiring Data Analyst
 
-B.Tech in Computer Science and Engineering graduate with hands-on experience in data analysis, data cleaning, and visualization through personal and internship projects. Skilled in Python, Pandas, NumPy, Matplotlib, Seaborn, MySQL, Excel, and Power BI to clean and analyze datasets, identify patterns, and present data-driven business insights.
+I am an aspiring Data Analyst with skills in SQL, Python, Microsoft Excel, and Power BI. I enjoy exploring datasets, identifying meaningful patterns, and translating analysis into actionable business insights. My projects focus on customer behavior, profitability, and industry trends through data analysis and visualization.
 
-## About Me
-- B.Tech in Computer Science and Engineering from Christ Institute of Technology, Pondicherry University (2026).
-- Completed a Data Analyst Internship at GROWAI.
-- Worked on projects involving customer churn, electric vehicle registration, and COVID-19 data analysis.
+**Email:** vvijayashanthi45@gmail.com
+
+---
 
 ## Technical Skills
-- **Programming Language:** Python
+
+- **Programming & Databases:** Python, SQL (MySQL)
 - **Python Libraries:** Pandas, NumPy, Matplotlib, Seaborn
-- **Database:** MySQL
-- **Data Visualization:** Power BI
-- **Spreadsheet:** Microsoft Excel
+- **Data Analysis & Spreadsheet Tools:** Microsoft Excel (Data Cleaning, VLOOKUP, XLOOKUP, PivotTables, PivotCharts)
+- **Data Visualization:** Power BI, Matplotlib, Seaborn
+- **Analytics Techniques:** Data Cleaning, Data Transformation, Exploratory Data Analysis (EDA), KPI Dashboards, Business Reporting
 
-## Internship Experience
-
-**Data Analyst Intern | GROWAI**
-
-Worked on data analysis projects involving Python, Power BI, and Excel.
-
-- Analyzed **Electric Vehicle Registration Analysis** data using Python, Pandas, Matplotlib, and Seaborn.
-- Developed an interactive **COVID-19 Cases & Vaccination Analysis** dashboard using Power BI to explore COVID-19 cases and vaccination patterns.
-- Performed **Bank Customer Churn Analysis** using Excel formulas and Pivot Tables.
+---
 
 ## Featured Projects
 
-### 1. Telecom Customer Churn Analysis
-**Personal Project | Python, Pandas, Matplotlib, Seaborn, MySQL, Power BI**
+### 1. Customer Churn Risk & Retention Analysis
+*MySQL | Python | Power BI*
 
-Analyzed 7,043 telecom customer records to understand customer churn patterns.
-
-**Key Findings:**
-- Overall customer churn rate: 26.54%.
-- Month-to-month contract churn rate: 42.71%.
-- Identified differences in churn across internet services, payment methods, and support services.
-
-[View Project](https://github.com/vijayashanthi-v45/Customer-Churn-Analysis)
-
-### 2. Electric Vehicle Registration Analysis
-**GROWAI Internship Project | Python, Pandas, Matplotlib, Seaborn**
-
-Analyzed 289,564 electric vehicle registration records.
+Analyzed 7,043 telecom customer records to understand customer churn patterns and identify segments with higher churn rates.
 
 **Key Findings:**
-- Tesla had the highest number of vehicle registrations: 118,148.
-- Model Y was the most registered model: 62,979.
-- King County recorded the highest number of registrations: 140,130.
+- Electronic check users had a higher churn rate of **45.29%**.
+- Month-to-month contract customers had a higher churn rate of **42.71%**.
 
-[View Project](https://github.com/vijayashanthi-v45/Electric-Vehicle-Analysis)
+**Business Recommendation:** Review payment processes and promote longer-term contract options to support customer retention.
 
-### 3. COVID-19 Cases & Vaccination Analysis
-**GROWAI Internship Project | Power BI**
+[View Project Repository](https://github.com/vijayashanthi-v45/Customer-Churn-Risk-Retention-Analysis)
 
-Developed an interactive dashboard to analyze COVID-19 cases, recoveries, deaths, state-wise impact, global vaccination progress, and vaccine types.
+### 2. Retail Discount & Profitability Analysis
+*Microsoft Excel*
 
-**Dashboard Highlights:**
-- KPI cards for key COVID-19 and vaccination figures.
-- State-wise comparisons of COVID-19 cases.
-- Global vaccination trends and vaccine type analysis.
-
-[View Project](https://github.com/vijayashanthi-v45/COVID-19-Cases-and-Vaccination-Analysis)
-
-### 4. Bank Customer Churn Analysis
-**GROWAI Internship Project | Microsoft Excel**
-
-Analyzed 500 bank customer records using data cleaning, Pivot Tables, and Excel formulas.
+Analyzed 10,194 order records to understand how discount levels, product sub-categories, and regional performance relate to profitability.
 
 **Key Findings:**
-- Overall customer churn: 272 customers (54.40%).
-- France recorded the highest country-wise churn rate: 59.65%.
-- Compared churn patterns across age groups, geography, and customer attributes.
+- High Discount orders generated a loss of **$100,029.73**, with a profit margin of **-77.37%**.
+- No Discount sales generated the highest profit of **$326,718.59**.
 
-[View Project](https://github.com/vijayashanthi-v45/Bank-Customer-Churn-Analysis)
+**Business Recommendation:** Introduce stricter discount controls to reduce losses and improve profitability.
+
+[View Project Repository](https://github.com/vijayashanthi-v45/Retail-Discount-Profitability-Analysis)
+
+### 3. Electric Vehicle (EV) Registration Analysis
+*Python | Pandas | Matplotlib | Seaborn*
+
+Analyzed 289,564 electric vehicle registration records to explore manufacturer popularity, vehicle models, regional distribution, and electric range.
+
+**Key Findings:**
+- Tesla Model Y was the top EV model with **62,979 registrations**.
+- King County recorded the highest number of registrations with **140,130 vehicles**.
+
+**Business Recommendation:** Use popular-model trends to support inventory planning and regional registration patterns to identify areas for targeted charging infrastructure expansion.
+
+[View Project Repository](https://github.com/vijayashanthi-v45/Electric-Vehicle-Analysis)
+
+---
 
 ## Education
 
-**Bachelor of Technology (B.Tech) – Computer Science and Engineering**
+**Christ Institute of Technology (CIT)**  
+Pondicherry University
 
-Christ Institute of Technology, Pondicherry University | 2026
+B.Tech in Computer Science and Engineering (CSE)  
+2022 – 2026 | **CGPA: 8.45 / 10**
 
-**CGPA: 8.45**
+---
+
+## Certifications
+
+- Data Analysis Course – GROWAI | October 2026
+
+---
+
+## Achievements
+
+**First Place – Final Year B.Tech CSE (2025–2026)**
+
+Secured First Place at Christ Institute of Technology for the highest academic performance.
