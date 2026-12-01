@@ -1,84 +1,219 @@
-# Vijaya Shanthi V
+<!-- ===================================================== -->
+<!--                  PROFILE BANNER                       -->
+<!-- ===================================================== -->
 
-### Aspiring Data Analyst
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=Welcome%20to%20my%20Profile&fontSize=42&fontColor=ffffff&fontAlignY=38&animation=fadeIn">
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=Welcome%20to%20my%20Profile&fontSize=42&fontColor=ffffff&fontAlignY=38&animation=fadeIn">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=Welcome%20to%20my%20Profile&fontSize=42&fontColor=ffffff&fontAlignY=38&animation=fadeIn" width="100%" alt="Profile Banner"/>
+</picture>
 
-I am an aspiring Data Analyst with skills in SQL, Microsoft Excel, Power BI, and Python. I enjoy exploring datasets, identifying meaningful patterns, and translating analysis into actionable business insights. My projects focus on customer behavior, profitability, and industry trends through data analysis and visualization.
+<!-- ===================================================== -->
+<!--                    INTRODUCTION                       -->
+<!-- ===================================================== -->
 
-**Email:** vvijayashanthi45@gmail.com
+<h1 align="center">
+  Hey there, I'm Vijaya Shanthi V 👋
+</h1>
 
----
+<h3 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=EF93C4&center=true&vCenter=true&width=600&lines=Entry-Level+Data+Analyst;Turning+Data+into+Meaningful+Insights;SQL+%7C+Excel+%7C+Power+BI+%7C+Python;Learning+and+Growing+Every+Day" alt="Typing SVG"/>
+</h3>
 
-## Technical Skills
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=vijayashanthi-v45&label=PROFILE+VIEWS&color=EF93C4&style=for-the-badge" alt="Profile Views"/>
+  <a href="https://github.com/vijayashanthi-v45?tab=followers">
+    <img src="https://img.shields.io/github/followers/vijayashanthi-v45?label=Followers&style=for-the-badge&color=F8BBD0&labelColor=1C1C1C" alt="GitHub Followers"/>
+  </a>
+  <a href="https://github.com/vijayashanthi-v45?tab=repositories">
+    <img src="https://img.shields.io/github/stars/vijayashanthi-v45?label=Stars&style=for-the-badge&color=FF69B4&labelColor=1C1C1C" alt="GitHub Stars"/>
+  </a>
+</p>
 
-- **Programming & Databases:** Python, SQL (MySQL)
-- **Python Libraries:** Pandas, NumPy, Matplotlib, Seaborn
-- **Data Analysis & Spreadsheet Tools:** Microsoft Excel (Data Cleaning, VLOOKUP, XLOOKUP, PivotTables, PivotCharts)
-- **Data Visualization:** Power BI, Matplotlib, Seaborn
-- **Analytics Techniques:** Data Cleaning, Data Transformation, Exploratory Data Analysis (EDA), KPI Dashboards, Business Reporting
+<br/>
 
----
+<!-- ===================================================== -->
+<!--                      ABOUT ME                         -->
+<!-- ===================================================== -->
 
-## Featured Projects
+<h2 align="center">✧ About Me ✧</h2>
 
-### 1. Customer Churn Risk & Retention Analysis
-*MySQL | Python | Power BI*
+<table align="center" border="0">
+<tr>
+<td width="65%" valign="middle">
 
-Analyzed 7,043 telecom customer records to understand customer churn patterns and identify segments with higher churn rates.
+### Hello! I'm Vijaya Shanthi.
 
-**Key Findings:**
-- Electronic check users had a higher churn rate of **45.29%**.
-- Month-to-month contract customers had a higher churn rate of **42.71%**.
+I'm an Entry-Level Data Analyst passionate about transforming raw data into meaningful insights and supporting data-driven decision-making.
 
-**Business Recommendation:** Review payment processes and promote longer-term contract options to support customer retention.
+- 🎓 B.Tech Computer Science & Engineering Graduate (2026)
+- 📊 Interested in Data Analysis and Business Intelligence
+- 💻 Skilled in SQL, Excel, Power BI and Python
+- 🔍 Enjoy exploring datasets and identifying meaningful patterns
+- 📈 Building projects focused on real-world business problems
+- 🌱 Continuously learning and improving my analytical skills
 
-[View Project Repository](https://github.com/vijayashanthi-v45/Customer-Churn-Risk-Retention-Analysis)
+**My Goal:** To begin my career as a Data Analyst and contribute to solving business problems through data.
 
-### 2. Retail Discount & Profitability Analysis
-*Microsoft Excel*
+</td>
+<td width="35%" align="center" valign="middle">
 
-Analyzed 10,194 order records to understand how discount levels, product sub-categories, and regional performance relate to profitability.
+<img src="https://github.com/vijayashanthi-v45.png" width="200" alt="Vijaya Shanthi GitHub Avatar" style="border-radius:50%;"/>
 
-**Key Findings:**
-- High Discount orders generated a loss of **$100,029.73**, with a profit margin of **-77.37%**.
-- No Discount sales generated the highest profit of **$326,718.59**.
+</td>
+</tr>
+</table>
 
-**Business Recommendation:** Introduce stricter discount controls to reduce losses and improve profitability.
+<br/>
 
-[View Project Repository](https://github.com/vijayashanthi-v45/Retail-Discount-Profitability-Analysis)
+<!-- ===================================================== -->
+<!--                    TECH STACK                         -->
+<!-- ===================================================== -->
 
-### 3. Electric Vehicle (EV) Registration Analysis
-*Python | Pandas | Matplotlib | Seaborn*
+<h2 align="center">✧ Tech Stack ✧</h2>
 
-Analyzed 289,564 electric vehicle registration records to explore manufacturer popularity, vehicle models, regional distribution, and electric range.
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mysql,excel,powerbi,python&theme=light" alt="Tech Stack"/>
+</p>
 
-**Key Findings:**
-- Tesla Model Y was the top EV model with **62,979 registrations**.
-- King County recorded the highest number of registrations with **140,130 vehicles**.
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=pandas,numpy,matplotlib,seaborn,git,github,vscode&theme=light" alt="Additional Tools"/>
+</p>
 
-**Business Recommendation:** Use popular-model trends to support inventory planning and regional registration patterns to identify areas for targeted charging infrastructure expansion.
+<p align="center">
+  <b>SQL (MySQL) • Microsoft Excel • Power BI • Python</b>
+  <br/>
+  Pandas • NumPy • Matplotlib • Seaborn • Git • GitHub
+</p>
 
-[View Project Repository](https://github.com/vijayashanthi-v45/Electric-Vehicle-Analysis)
+<br/>
 
----
+<!-- ===================================================== -->
+<!--                  GITHUB STATISTICS                     -->
+<!-- ===================================================== -->
 
-## Education
+<h2 align="center">✧ GitHub Statistics ✧</h2>
 
-**Christ Institute of Technology (CIT)**  
-Pondicherry University
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=vijayashanthi-v45&show_icons=true&hide_border=true&bg_color=0D1117&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0&ring_color=EF93C4&include_all_commits=true" alt="GitHub Stats"/>
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vijayashanthi-v45&layout=compact&hide_border=true&bg_color=0D1117&title_color=EF93C4&text_color=F8BBD0" alt="Top Languages"/>
+</p>
 
-B.Tech in Computer Science and Engineering (CSE)  
-2022 – 2026 | **CGPA: 8.45 / 10**
+<br/>
 
----
+<!-- ===================================================== -->
+<!--                   GITHUB STREAK                       -->
+<!-- ===================================================== -->
 
-## Certifications
+<h2 align="center">✧ Contribution Streak ✧</h2>
 
-- Data Analysis Course – GROWAI | October 2026
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=vijayashanthi-v45&theme=transparent&hide_border=true&background=0D1117&ring=EF93C4&fire=FF69B4&currStreakLabel=F8BBD0&sideLabels=EF93C4&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=AAAAAA" alt="GitHub Streak Stats"/>
+</p>
 
----
+<br/>
 
-## Achievements
+<!-- ===================================================== -->
+<!--                  ACTIVITY GRAPH                       -->
+<!-- ===================================================== -->
 
-**First Place – Final Year B.Tech CSE (2025–2026)**
+<h2 align="center">✧ Contribution Activity ✧</h2>
 
-Secured First Place at Christ Institute of Technology for the highest academic performance.
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vijayashanthi-v45&bg_color=0D1117&color=F8BBD0&line=EF93C4&point=FF69B4&area=true&hide_border=true&custom_title=My%20GitHub%20Activity" width="95%" alt="GitHub Activity Graph"/>
+</p>
+
+<br/>
+
+<!-- ===================================================== -->
+<!--                  CONTRIBUTION SNAKE                   -->
+<!-- ===================================================== -->
+
+<h2 align="center">✧ Contribution Snake ✧</h2>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/vijayashanthi-v45/vijayashanthi-v45/output/github-contribution-grid-snake.svg" alt="Contribution Snake Animation"/>
+</p>
+
+<!--
+  GITHUB ACTION SETUP:
+
+  1. Create a workflow file:
+     .github/workflows/snake.yml
+
+  2. Add the following workflow:
+
+  name: Generate Contribution Snake
+
+  on:
+    schedule:
+      - cron: "0 */12 * * *"
+    workflow_dispatch:
+
+  permissions:
+    contents: write
+
+  jobs:
+    generate:
+      runs-on: ubuntu-latest
+      steps:
+        - uses: Platane/snk@v3
+          with:
+            github_user_name: vijayashanthi-v45
+            outputs: |
+              dist/github-contribution-grid-snake.svg
+        - uses: crazy-max/ghaction-github-pages@v4
+          with:
+            target_branch: output
+            build_dir: dist
+          env:
+            GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  3. Commit and push the workflow file.
+  4. Go to Actions and run the workflow once.
+  5. Enable GitHub Actions permissions for read and write.
+  6. The output branch will be created automatically.
+-->
+
+<br/>
+
+<!-- ===================================================== -->
+<!--                     CONNECT                           -->
+<!-- ===================================================== -->
+
+<h2 align="center">✧ Let's Connect ✧</h2>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://x.com/YOUR-X-USERNAME">
+    <img src="https://img.shields.io/badge/X-Follow-F8BBD0?style=for-the-badge&logo=x&logoColor=black" alt="X"/>
+  </a>
+  <a href="https://www.instagram.com/YOUR-INSTAGRAM-USERNAME/">
+    <img src="https://img.shields.io/badge/Instagram-Follow-FF69B4?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+  </a>
+  <a href="https://www.tiktok.com/@YOUR-TIKTOK-USERNAME">
+    <img src="https://img.shields.io/badge/TikTok-Follow-EF93C4?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"/>
+  </a>
+  <a href="https://www.youtube.com/@YOUR-YOUTUBE-USERNAME">
+    <img src="https://img.shields.io/badge/YouTube-Subscribe-FF69B4?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
+  </a>
+  <a href="mailto:vvijayashanthi45@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-F8BBD0?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+</p>
+
+<br/>
+
+<!-- ===================================================== -->
+<!--                       FOOTER                           -->
+<!-- ===================================================== -->
+
+<p align="center">
+  <i>Thanks for visiting my profile! Let's connect, collaborate, and grow together.</i>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=120&section=footer" width="100%" alt="Pink Waving Footer"/>
+</p>
