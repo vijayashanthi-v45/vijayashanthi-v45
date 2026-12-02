@@ -1,219 +1,215 @@
-<!-- ===================================================== -->
-<!--                  PROFILE BANNER                       -->
-<!-- ===================================================== -->
+\<!-- ==================== HEADER BANNER ==================== -->
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=Welcome%20to%20my%20Profile&fontSize=42&fontColor=ffffff&fontAlignY=38&animation=fadeIn">
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=Welcome%20to%20my%20Profile&fontSize=42&fontColor=ffffff&fontAlignY=38&animation=fadeIn">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=Welcome%20to%20my%20Profile&fontSize=42&fontColor=ffffff&fontAlignY=38&animation=fadeIn" width="100%" alt="Profile Banner"/>
-</picture>
+\<picture>   \<source media="(prefers-color-scheme: dark)" srcset="[https://capsule-render.vercel.app/api?type=waving&color=0\:EF93C4,50\:F8BBD0,100\:FF69B4&height=200&section=header&fontColor=ffffff](https://capsule-render.vercel.app/api?type=waving\&color=0\:EF93C4,50\:F8BBD0,100\:FF69B4\&height=200\&section=header\&fontColor=ffffff)"/>   \<source media="(prefers-color-scheme: light)" srcset="[https://capsule-render.vercel.app/api?type=waving&color=0\:EF93C4,50\:F8BBD0,100\:FF69B4&height=200&section=header&fontColor=24292F](https://capsule-render.vercel.app/api?type=waving\&color=0\:EF93C4,50\:F8BBD0,100\:FF69B4\&height=200\&section=header\&fontColor=24292F)"/>   \<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0\:EF93C4,50\:F8BBD0,100\:FF69B4&height=200&section=header](https://capsule-render.vercel.app/api?type=waving\&color=0\:EF93C4,50\:F8BBD0,100\:FF69B4\&height=200\&section=header)" alt="Pink Profile Banner"/> \</picture>
 
-<!-- ===================================================== -->
-<!--                    INTRODUCTION                       -->
-<!-- ===================================================== -->
+\<div align="center">
 
-<h1 align="center">
-  Hey there, I'm Vijaya Shanthi V 👋
-</h1>
+# Vijaya Shanthi V
 
-<h3 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=EF93C4&center=true&vCenter=true&width=600&lines=Entry-Level+Data+Analyst;Turning+Data+into+Meaningful+Insights;SQL+%7C+Excel+%7C+Power+BI+%7C+Python;Learning+and+Growing+Every+Day" alt="Typing SVG"/>
-</h3>
+### Entry-Level Data Analyst
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=vijayashanthi-v45&label=PROFILE+VIEWS&color=EF93C4&style=for-the-badge" alt="Profile Views"/>
-  <a href="https://github.com/vijayashanthi-v45?tab=followers">
-    <img src="https://img.shields.io/github/followers/vijayashanthi-v45?label=Followers&style=for-the-badge&color=F8BBD0&labelColor=1C1C1C" alt="GitHub Followers"/>
-  </a>
-  <a href="https://github.com/vijayashanthi-v45?tab=repositories">
-    <img src="https://img.shields.io/github/stars/vijayashanthi-v45?label=Stars&style=for-the-badge&color=FF69B4&labelColor=1C1C1C" alt="GitHub Stars"/>
-  </a>
-</p>
+\<img src="[https://readme-typing-svg.demolab.com?font=Arial&weight=500&size=20&pause=1200&color=EF93C4&center=true&vCenter=true&width=550&lines=SQL+%7C+Excel+%7C+Power+BI+%7C+Python;Data+Analysis+%26+Visualization;Transforming+Data+into+Business+Insights](https://readme-typing-svg.demolab.com?font=Arial\&weight=500\&size=20\&pause=1200\&color=EF93C4\&center=true\&vCenter=true\&width=550\&lines=SQL+%7C+Excel+%7C+Power+BI+%7C+Python;Data+Analysis+%26+Visualization;Transforming+Data+into+Business+Insights)" alt="Typing Animation"/>
 
-<br/>
+\<a href="mailto\:vvijayashanthi45\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-Contact-FF69B4?style=flat-square&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-FF69B4?style=flat-square\&logo=gmail\&logoColor=white)" alt="Email"/> \</a>
 
-<!-- ===================================================== -->
-<!--                      ABOUT ME                         -->
-<!-- ===================================================== -->
+\<a href="YOUR_LINKEDIN_URL"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-EF93C4?style=flat-square&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-EF93C4?style=flat-square\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/> \</a>
 
-<h2 align="center">✧ About Me ✧</h2>
+\</div>
 
-<table align="center" border="0">
-<tr>
-<td width="65%" valign="middle">
+---
 
-### Hello! I'm Vijaya Shanthi.
+\<!-- ==================== ABOUT ME ==================== -->
 
-I'm an Entry-Level Data Analyst passionate about transforming raw data into meaningful insights and supporting data-driven decision-making.
+## About Me
 
-- 🎓 B.Tech Computer Science & Engineering Graduate (2026)
-- 📊 Interested in Data Analysis and Business Intelligence
-- 💻 Skilled in SQL, Excel, Power BI and Python
-- 🔍 Enjoy exploring datasets and identifying meaningful patterns
-- 📈 Building projects focused on real-world business problems
-- 🌱 Continuously learning and improving my analytical skills
+\<table>
+\<tr>
+\<td width="65%" valign="middle">
 
-**My Goal:** To begin my career as a Data Analyst and contribute to solving business problems through data.
+I am an Entry-Level Data Analyst with skills in SQL, Microsoft Excel, Power BI, and Python.
 
-</td>
-<td width="35%" align="center" valign="middle">
+I enjoy exploring datasets, identifying meaningful patterns, and translating analytical findings into actionable business insights.
 
-<img src="https://github.com/vijayashanthi-v45.png" width="200" alt="Vijaya Shanthi GitHub Avatar" style="border-radius:50%;"/>
+Across three personal projects, I have analyzed **300K+ records**, explored customer behavior, evaluated business profitability, and identified industry trends.
 
-</td>
-</tr>
-</table>
+- B.Tech in Computer Science and Engineering
+- CGPA: 8.45 / 10
+- Interested in Data Analytics and Business Intelligence
+- Focused on practical, business-oriented data projects
 
-<br/>
+\</td> \<td width="35%" align="center" valign="middle">
 
-<!-- ===================================================== -->
-<!--                    TECH STACK                         -->
-<!-- ===================================================== -->
+\<img src="[https://github.com/vijayashanthi-v45.png](https://github.com/vijayashanthi-v45.png)" width="180" alt="Vijaya Shanthi Profile Picture"/>
 
-<h2 align="center">✧ Tech Stack ✧</h2>
+\</td>
+\</tr>
+\</table>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,excel,powerbi,python&theme=light" alt="Tech Stack"/>
-</p>
+---
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=pandas,numpy,matplotlib,seaborn,git,github,vscode&theme=light" alt="Additional Tools"/>
-</p>
+\<!-- ==================== TECHNICAL SKILLS ==================== -->
 
-<p align="center">
-  <b>SQL (MySQL) • Microsoft Excel • Power BI • Python</b>
-  <br/>
-  Pandas • NumPy • Matplotlib • Seaborn • Git • GitHub
-</p>
+## Technical Skills
 
-<br/>
+\<div align="center">
 
-<!-- ===================================================== -->
-<!--                  GITHUB STATISTICS                     -->
-<!-- ===================================================== -->
+**Databases & Programming**
 
-<h2 align="center">✧ GitHub Statistics ✧</h2>
+\<img src="[https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=flat-square\&logo=mysql\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)"/>
 
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=vijayashanthi-v45&show_icons=true&hide_border=true&bg_color=0D1117&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0&ring_color=EF93C4&include_all_commits=true" alt="GitHub Stats"/>
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vijayashanthi-v45&layout=compact&hide_border=true&bg_color=0D1117&title_color=EF93C4&text_color=F8BBD0" alt="Top Languages"/>
-</p>
+\<br/>\<br/>
 
-<br/>
+**Spreadsheets & Business Intelligence**
 
-<!-- ===================================================== -->
-<!--                   GITHUB STREAK                       -->
-<!-- ===================================================== -->
+\<img src="[https://img.shields.io/badge/Microsoft_Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white](https://img.shields.io/badge/Microsoft_Excel-217346?style=flat-square\&logo=microsoftexcel\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square\&logo=powerbi\&logoColor=black)"/>
 
-<h2 align="center">✧ Contribution Streak ✧</h2>
+\<br/>\<br/>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=vijayashanthi-v45&theme=transparent&hide_border=true&background=0D1117&ring=EF93C4&fire=FF69B4&currStreakLabel=F8BBD0&sideLabels=EF93C4&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=AAAAAA" alt="GitHub Streak Stats"/>
-</p>
+**Python Libraries**
 
-<br/>
+\<img src="[https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=flat-square\&logo=pandas\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=flat-square\&logo=numpy\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Matplotlib-11557C?style=flat-square](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)"/>
+\<img src="[https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square)"/>
 
-<!-- ===================================================== -->
-<!--                  ACTIVITY GRAPH                       -->
-<!-- ===================================================== -->
+\<br/>\<br/>
 
-<h2 align="center">✧ Contribution Activity ✧</h2>
+**Development Tools**
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vijayashanthi-v45&bg_color=0D1117&color=F8BBD0&line=EF93C4&point=FF69B4&area=true&hide_border=true&custom_title=My%20GitHub%20Activity" width="95%" alt="GitHub Activity Graph"/>
-</p>
+\<img src="[https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square\&logo=visualstudiocode\&logoColor=white)"/>
 
-<br/>
+\</div>
 
-<!-- ===================================================== -->
-<!--                  CONTRIBUTION SNAKE                   -->
-<!-- ===================================================== -->
+### Core Competencies
 
-<h2 align="center">✧ Contribution Snake ✧</h2>
+| Category  | Skills                                                                                                   |
+| :-------- | :------------------------------------------------------------------------------------------------------- |
+| SQL       | MySQL, JOINs, Subqueries, Window Functions, GROUP BY, HAVING, CASE WHEN, Aggregate Functions             |
+| Python    | Pandas, NumPy, Matplotlib, Seaborn                                                                       |
+| Excel     | Data Cleaning, VLOOKUP, XLOOKUP, PivotTables, PivotCharts, Slicers                                       |
+| Power BI  | Power Query, Basic DAX, Interactive KPI Dashboards                                                       |
+| Analytics | Data Cleaning, Data Validation, Data Transformation, Exploratory Data Analysis (EDA), Business Reporting |
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/vijayashanthi-v45/vijayashanthi-v45/output/github-contribution-grid-snake.svg" alt="Contribution Snake Animation"/>
-</p>
+---
 
-<!--
-  GITHUB ACTION SETUP:
+\<!-- ==================== FEATURED PROJECTS ==================== -->
 
-  1. Create a workflow file:
-     .github/workflows/snake.yml
+## Featured Projects
 
-  2. Add the following workflow:
+\<div align="center">
 
-  name: Generate Contribution Snake
+Three personal projects demonstrating practical data analysis, visualization, and business problem-solving.
 
-  on:
-    schedule:
-      - cron: "0 */12 * * *"
-    workflow_dispatch:
+\</div>
 
-  permissions:
-    contents: write
+### 01. Customer Churn Risk & Retention Analysis
 
-  jobs:
-    generate:
-      runs-on: ubuntu-latest
-      steps:
-        - uses: Platane/snk@v3
-          with:
-            github_user_name: vijayashanthi-v45
-            outputs: |
-              dist/github-contribution-grid-snake.svg
-        - uses: crazy-max/ghaction-github-pages@v4
-          with:
-            target_branch: output
-            build_dir: dist
-          env:
-            GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+\<sub>MySQL · Python · Power BI\</sub>
 
-  3. Commit and push the workflow file.
-  4. Go to Actions and run the workflow once.
-  5. Enable GitHub Actions permissions for read and write.
-  6. The output branch will be created automatically.
--->
+Analyzed **7,043 telecom customer records** to understand customer churn patterns and identify high-risk customer segments.
 
-<br/>
+**Key Findings**
 
-<!-- ===================================================== -->
-<!--                     CONNECT                           -->
-<!-- ===================================================== -->
+- Overall customer churn rate: **26.54%**
+- Electronic check users: **45.29% churn**
+- Month-to-month contract customers: **42.71% churn**
 
-<h2 align="center">✧ Let's Connect ✧</h2>
+**Business Recommendation**
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://x.com/YOUR-X-USERNAME">
-    <img src="https://img.shields.io/badge/X-Follow-F8BBD0?style=for-the-badge&logo=x&logoColor=black" alt="X"/>
-  </a>
-  <a href="https://www.instagram.com/YOUR-INSTAGRAM-USERNAME/">
-    <img src="https://img.shields.io/badge/Instagram-Follow-FF69B4?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-  </a>
-  <a href="https://www.tiktok.com/@YOUR-TIKTOK-USERNAME">
-    <img src="https://img.shields.io/badge/TikTok-Follow-EF93C4?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"/>
-  </a>
-  <a href="https://www.youtube.com/@YOUR-YOUTUBE-USERNAME">
-    <img src="https://img.shields.io/badge/YouTube-Subscribe-FF69B4?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
-  </a>
-  <a href="mailto:vvijayashanthi45@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-F8BBD0?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-</p>
+Review payment processes, strengthen early-tenure customer support, and encourage longer-term contracts to support customer retention.
 
-<br/>
+\<div align="center">
 
-<!-- ===================================================== -->
-<!--                       FOOTER                           -->
-<!-- ===================================================== -->
+\<a href="[https://github.com/vijayashanthi-v45/Customer-Churn-Risk-Retention-Analysis](https://github.com/vijayashanthi-v45/Customer-Churn-Risk-Retention-Analysis)">
+\<img src="[https://img.shields.io/badge/Explore_Project-FF69B4?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explore_Project-FF69B4?style=for-the-badge\&logo=github\&logoColor=white)" alt="Customer Churn Project"/>
+\</a>
 
-<p align="center">
-  <i>Thanks for visiting my profile! Let's connect, collaborate, and grow together.</i>
-</p>
+\</div>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=120&section=footer" width="100%" alt="Pink Waving Footer"/>
-</p>
+---
+
+### 02. Retail Discount & Profitability Analysis
+
+\<sub>Microsoft Excel\</sub>
+
+Analyzed **10,194 retail order records** to evaluate how discount levels, product sub-categories, and regional performance relate to profitability.
+
+**Key Findings**
+
+- High Discount orders generated a loss of **$100,029.73**.
+- High Discount profit margin: **-77.37%**.
+- No Discount orders generated the highest profit of **$326,718.59**.
+
+**Business Recommendation**
+
+Introduce stricter discount approval controls and review loss-making products to protect profit margins.
+
+\<div align="center">
+
+\<a href="[https://github.com/vijayashanthi-v45/Retail-Discount-Profitability-Analysis](https://github.com/vijayashanthi-v45/Retail-Discount-Profitability-Analysis)">
+\<img src="[https://img.shields.io/badge/Explore_Project-FF69B4?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explore_Project-FF69B4?style=for-the-badge\&logo=github\&logoColor=white)" alt="Retail Analysis Project"/>
+\</a>
+
+\</div>
+
+---
+
+### 03. Electric Vehicle (EV) Registration Analysis
+
+\<sub>Python · Pandas · Matplotlib · Seaborn\</sub>
+
+Analyzed **289,564 electric vehicle registration records** to explore manufacturer popularity, vehicle models, regional distribution, and electric range.
+
+**Key Findings**
+
+- Leading manufacturer: **Tesla (118,148 registrations)**.
+- Top EV model: **Tesla Model Y (62,979 registrations)**.
+- Leading county: **King County (140,130 registrations)**.
+
+**Business Recommendation**
+
+Use popular-model trends to support inventory planning and regional registration patterns to identify areas for targeted charging infrastructure expansion.
+
+\<div align="center">
+
+\<a href="[https://github.com/vijayashanthi-v45/Electric-Vehicle-Analysis](https://github.com/vijayashanthi-v45/Electric-Vehicle-Analysis)">
+\<img src="[https://img.shields.io/badge/Explore_Project-FF69B4?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explore_Project-FF69B4?style=for-the-badge\&logo=github\&logoColor=white)" alt="EV Analysis Project"/>
+\</a>
+
+\</div>
+
+---
+
+\<!-- ==================== CONNECT ==================== -->
+
+## Let's Connect
+
+\<div align="center">
+
+I'm open to connecting with professionals and exploring Entry-Level Data Analyst opportunities.
+
+\<br/>
+
+\<a href="mailto\:vvijayashanthi45\@gmail.com">
+\<img src="[https://img.shields.io/badge/Email-vvijayashanthi45%40gmail.com-FF69B4?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-vvijayashanthi45%40gmail.com-FF69B4?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>
+\</a>
+
+\<a href="YOUR_LINKEDIN_URL">
+\<img src="[https://img.shields.io/badge/LinkedIn-Connect-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-EF93C4?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
+\</a>
+
+\</div>
+
+\<br/>
+
+\<div align="center">
+
+**Thank you for visiting my profile!**
+
+\</div>
+
+\<!-- ==================== FOOTER ==================== -->
+
+\<p align="center"> \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0\:EF93C4,50\:F8BBD0,100\:FF69B4&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0\:EF93C4,50\:F8BBD0,100\:FF69B4\&height=110\&section=footer)" width="100%" alt="Pink Footer"/> \</p>
