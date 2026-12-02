@@ -1,30 +1,38 @@
-\<!-- ==================== HEADER BANNER ==================== -->
 
-\<picture>   \<source media="(prefers-color-scheme: dark)" srcset="[https://capsule-render.vercel.app/api?type=waving&color=0\:EF93C4,50\:F8BBD0,100\:FF69B4&height=200&section=header&fontColor=ffffff](https://capsule-render.vercel.app/api?type=waving\&color=0\:EF93C4,50\:F8BBD0,100\:FF69B4\&height=200\&section=header\&fontColor=ffffff)"/>   \<source media="(prefers-color-scheme: light)" srcset="[https://capsule-render.vercel.app/api?type=waving&color=0\:EF93C4,50\:F8BBD0,100\:FF69B4&height=200&section=header&fontColor=24292F](https://capsule-render.vercel.app/api?type=waving\&color=0\:EF93C4,50\:F8BBD0,100\:FF69B4\&height=200\&section=header\&fontColor=24292F)"/>   \<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0\:EF93C4,50\:F8BBD0,100\:FF69B4&height=200&section=header](https://capsule-render.vercel.app/api?type=waving\&color=0\:EF93C4,50\:F8BBD0,100\:FF69B4\&height=200\&section=header)" alt="Pink Profile Banner"/> \</picture>
+<!-- ==================== HEADER BANNER ==================== -->
 
-\<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=200&section=header&fontColor=ffffff"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=200&section=header&fontColor=24292F"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=200&section=header" alt="Pink Profile Banner"/>
+</picture>
+
+<div align="center">
 
 # Vijaya Shanthi V
 
 ### Entry-Level Data Analyst
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Arial&weight=500&size=20&pause=1200&color=EF93C4&center=true&vCenter=true&width=550&lines=SQL+%7C+Excel+%7C+Power+BI+%7C+Python;Data+Analysis+%26+Visualization;Transforming+Data+into+Business+Insights](https://readme-typing-svg.demolab.com?font=Arial\&weight=500\&size=20\&pause=1200\&color=EF93C4\&center=true\&vCenter=true\&width=550\&lines=SQL+%7C+Excel+%7C+Power+BI+%7C+Python;Data+Analysis+%26+Visualization;Transforming+Data+into+Business+Insights)" alt="Typing Animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Arial&weight=500&size=20&pause=1200&color=EF93C4&center=true&vCenter=true&width=550&lines=SQL+%7C+Excel+%7C+Power+BI+%7C+Python;Data+Analysis+%26+Visualization;Transforming+Data+into+Business+Insights" alt="Typing Animation"/>
 
-\<a href="mailto\:vvijayashanthi45\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-Contact-FF69B4?style=flat-square&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-FF69B4?style=flat-square\&logo=gmail\&logoColor=white)" alt="Email"/> \</a>
+<a href="mailto:vvijayashanthi45@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact-FF69B4?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+<a href="YOUR_LINKEDIN_URL">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-EF93C4?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
 
-\<a href="YOUR_LINKEDIN_URL"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-EF93C4?style=flat-square&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-EF93C4?style=flat-square\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/> \</a>
-
-\</div>
+</div>
 
 ---
 
-\<!-- ==================== ABOUT ME ==================== -->
+<!-- ==================== ABOUT ME ==================== -->
 
 ## About Me
 
-\<table>
-\<tr>
-\<td width="65%" valign="middle">
+<table>
+  <tr>
+    <td width="65%" valign="middle">
 
 I am an Entry-Level Data Analyst with skills in SQL, Microsoft Excel, Power BI, and Python.
 
@@ -37,76 +45,77 @@ Across three personal projects, I have analyzed **300K+ records**, explored cust
 - Interested in Data Analytics and Business Intelligence
 - Focused on practical, business-oriented data projects
 
-\</td> \<td width="35%" align="center" valign="middle">
-
-\<img src="[https://github.com/vijayashanthi-v45.png](https://github.com/vijayashanthi-v45.png)" width="180" alt="Vijaya Shanthi Profile Picture"/>
-
-\</td>
-\</tr>
-\</table>
+    </td>
+    <td width="35%" align="center" valign="middle">
+      <img src="https://github.com/vijayashanthi-v45.png" width="180" alt="Vijaya Shanthi Profile Picture"/>
+    </td>
+  </tr>
+</table>
 
 ---
 
-\<!-- ==================== TECHNICAL SKILLS ==================== -->
+<!-- ==================== TECHNICAL SKILLS ==================== -->
 
 ## Technical Skills
 
-\<div align="center">
+<div align="center">
 
 **Databases & Programming**
 
-\<img src="[https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=flat-square\&logo=mysql\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
 
-\<br/>\<br/>
+<br/><br/>
 
 **Spreadsheets & Business Intelligence**
 
-\<img src="[https://img.shields.io/badge/Microsoft_Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white](https://img.shields.io/badge/Microsoft_Excel-217346?style=flat-square\&logo=microsoftexcel\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square\&logo=powerbi\&logoColor=black)"/>
+<img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Microsoft Excel"/>
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI"/>
 
-\<br/>\<br/>
+<br/><br/>
 
 **Python Libraries**
 
-\<img src="[https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=flat-square\&logo=pandas\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=flat-square\&logo=numpy\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/Matplotlib-11557C?style=flat-square](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)"/>
-\<img src="[https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square)"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"/>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square" alt="Matplotlib"/>
+<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square" alt="Seaborn"/>
 
-\<br/>\<br/>
+<br/><br/>
 
 **Development Tools**
 
-\<img src="[https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square\&logo=visualstudiocode\&logoColor=white)"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
 
-\</div>
+</div>
 
 ### Core Competencies
 
-| Category  | Skills                                                                                                   |
-| :-------- | :------------------------------------------------------------------------------------------------------- |
-| SQL       | MySQL, JOINs, Subqueries, Window Functions, GROUP BY, HAVING, CASE WHEN, Aggregate Functions             |
-| Python    | Pandas, NumPy, Matplotlib, Seaborn                                                                       |
-| Excel     | Data Cleaning, VLOOKUP, XLOOKUP, PivotTables, PivotCharts, Slicers                                       |
-| Power BI  | Power Query, Basic DAX, Interactive KPI Dashboards                                                       |
+| Category | Skills |
+|:---|:---|
+| SQL | MySQL, JOINs, Subqueries, Window Functions, GROUP BY, HAVING, CASE WHEN, Aggregate Functions |
+| Python | Pandas, NumPy, Matplotlib, Seaborn |
+| Excel | Data Cleaning, VLOOKUP, XLOOKUP, PivotTables, PivotCharts, Slicers |
+| Power BI | Power Query, Basic DAX, Interactive KPI Dashboards |
 | Analytics | Data Cleaning, Data Validation, Data Transformation, Exploratory Data Analysis (EDA), Business Reporting |
 
 ---
 
-\<!-- ==================== FEATURED PROJECTS ==================== -->
+<!-- ==================== FEATURED PROJECTS ==================== -->
 
 ## Featured Projects
 
-\<div align="center">
+<div align="center">
 
 Three personal projects demonstrating practical data analysis, visualization, and business problem-solving.
 
-\</div>
+</div>
 
 ### 01. Customer Churn Risk & Retention Analysis
 
-\<sub>MySQL · Python · Power BI\</sub>
+<sub>MySQL · Python · Power BI</sub>
 
 Analyzed **7,043 telecom customer records** to understand customer churn patterns and identify high-risk customer segments.
 
@@ -120,19 +129,17 @@ Analyzed **7,043 telecom customer records** to understand customer churn pattern
 
 Review payment processes, strengthen early-tenure customer support, and encourage longer-term contracts to support customer retention.
 
-\<div align="center">
-
-\<a href="[https://github.com/vijayashanthi-v45/Customer-Churn-Risk-Retention-Analysis](https://github.com/vijayashanthi-v45/Customer-Churn-Risk-Retention-Analysis)">
-\<img src="[https://img.shields.io/badge/Explore_Project-FF69B4?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explore_Project-FF69B4?style=for-the-badge\&logo=github\&logoColor=white)" alt="Customer Churn Project"/>
-\</a>
-
-\</div>
+<div align="center">
+  <a href="https://github.com/vijayashanthi-v45/Customer-Churn-Risk-Retention-Analysis">
+    <img src="https://img.shields.io/badge/Explore_Project-FF69B4?style=for-the-badge&logo=github&logoColor=white" alt="Customer Churn Project"/>
+  </a>
+</div>
 
 ---
 
 ### 02. Retail Discount & Profitability Analysis
 
-\<sub>Microsoft Excel\</sub>
+<sub>Microsoft Excel</sub>
 
 Analyzed **10,194 retail order records** to evaluate how discount levels, product sub-categories, and regional performance relate to profitability.
 
@@ -146,19 +153,17 @@ Analyzed **10,194 retail order records** to evaluate how discount levels, produc
 
 Introduce stricter discount approval controls and review loss-making products to protect profit margins.
 
-\<div align="center">
-
-\<a href="[https://github.com/vijayashanthi-v45/Retail-Discount-Profitability-Analysis](https://github.com/vijayashanthi-v45/Retail-Discount-Profitability-Analysis)">
-\<img src="[https://img.shields.io/badge/Explore_Project-FF69B4?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explore_Project-FF69B4?style=for-the-badge\&logo=github\&logoColor=white)" alt="Retail Analysis Project"/>
-\</a>
-
-\</div>
+<div align="center">
+  <a href="https://github.com/vijayashanthi-v45/Retail-Discount-Profitability-Analysis">
+    <img src="https://img.shields.io/badge/Explore_Project-FF69B4?style=for-the-badge&logo=github&logoColor=white" alt="Retail Analysis Project"/>
+  </a>
+</div>
 
 ---
 
 ### 03. Electric Vehicle (EV) Registration Analysis
 
-\<sub>Python · Pandas · Matplotlib · Seaborn\</sub>
+<sub>Python · Pandas · Matplotlib · Seaborn</sub>
 
 Analyzed **289,564 electric vehicle registration records** to explore manufacturer popularity, vehicle models, regional distribution, and electric range.
 
@@ -172,44 +177,39 @@ Analyzed **289,564 electric vehicle registration records** to explore manufactur
 
 Use popular-model trends to support inventory planning and regional registration patterns to identify areas for targeted charging infrastructure expansion.
 
-\<div align="center">
-
-\<a href="[https://github.com/vijayashanthi-v45/Electric-Vehicle-Analysis](https://github.com/vijayashanthi-v45/Electric-Vehicle-Analysis)">
-\<img src="[https://img.shields.io/badge/Explore_Project-FF69B4?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explore_Project-FF69B4?style=for-the-badge\&logo=github\&logoColor=white)" alt="EV Analysis Project"/>
-\</a>
-
-\</div>
+<div align="center">
+  <a href="https://github.com/vijayashanthi-v45/Electric-Vehicle-Analysis">
+    <img src="https://img.shields.io/badge/Explore_Project-FF69B4?style=for-the-badge&logo=github&logoColor=white" alt="EV Analysis Project"/>
+  </a>
+</div>
 
 ---
 
-\<!-- ==================== CONNECT ==================== -->
+<!-- ==================== CONNECT ==================== -->
 
 ## Let's Connect
 
-\<div align="center">
+<div align="center">
 
 I'm open to connecting with professionals and exploring Entry-Level Data Analyst opportunities.
 
-\<br/>
+<br/><br/>
 
-\<a href="mailto\:vvijayashanthi45\@gmail.com">
-\<img src="[https://img.shields.io/badge/Email-vvijayashanthi45%40gmail.com-FF69B4?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-vvijayashanthi45%40gmail.com-FF69B4?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>
-\</a>
+<a href="mailto:vvijayashanthi45@gmail.com">
+  <img src="https://img.shields.io/badge/Email-vvijayashanthi45%40gmail.com-FF69B4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+<a href="YOUR_LINKEDIN_URL">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
 
-\<a href="YOUR_LINKEDIN_URL">
-\<img src="[https://img.shields.io/badge/LinkedIn-Connect-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-EF93C4?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
-\</a>
-
-\</div>
-
-\<br/>
-
-\<div align="center">
+<br/><br/>
 
 **Thank you for visiting my profile!**
 
-\</div>
+</div>
 
-\<!-- ==================== FOOTER ==================== -->
+<!-- ==================== FOOTER ==================== -->
 
-\<p align="center"> \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0\:EF93C4,50\:F8BBD0,100\:FF69B4&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0\:EF93C4,50\:F8BBD0,100\:FF69B4\&height=110\&section=footer)" width="100%" alt="Pink Footer"/> \</p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=110&section=footer" width="100%" alt="Pink Footer"/>
+</p>
